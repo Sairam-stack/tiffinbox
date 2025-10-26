@@ -1,0 +1,10 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #ef4444;
+  color: white;
+}
+.logo { font-size: 1.8rem; font-weight: bold; }
+.cart { font-size: 1.2rem; }

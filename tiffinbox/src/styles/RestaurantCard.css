@@ -1,0 +1,27 @@
+.restaurant-card {
+  margin-bottom: 2rem;
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.restaurant-card h2 {
+  margin-bottom: 0.5rem;
+  color: #ef4444;
+}
+
+.view-menu-btn {
+  margin-bottom: 1rem;
+  padding: 0.5rem 1rem;
+  background-color: #10b981;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.view-menu-btn:hover {
+  transform: scale(1.05);
+}

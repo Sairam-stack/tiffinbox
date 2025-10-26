@@ -1,0 +1,26 @@
+.cart-panel {
+  position: fixed;
+  right: 1rem;
+  top: 80px;
+  width: 250px;
+  padding: 1rem;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+}
+
+.cart-panel ul {
+  list-style: none;
+  padding: 0;
+}
+
+.remove-btn {
+  margin-left: 0.5rem;
+  background-color: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  padding: 2px 5px;
+}

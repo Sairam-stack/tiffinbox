@@ -1,0 +1,11 @@
+.card {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 1rem;
+  text-align: center;
+  background: #fff;
+  transition: transform 0.2s ease;
+}
+.card:hover { transform: scale(1.05); }
+.card-image { width: 100%; border-radius: 10px; }
+button { margin-top: 0.5rem; padding: 0.5rem 1rem; cursor: pointer; background:#ef4444; color:white; border:none; border-radius:5px; }
